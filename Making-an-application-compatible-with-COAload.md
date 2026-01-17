@@ -10,7 +10,7 @@ Bunların ikiside tamamen farklı yöntemler olsa da ikisinde de V2'deki eksikli
 
 ## Modifiye
 Uygulamayı uyumlu olması için modifiye edecekseniz uygulamanın **kendisini ve tüm çalıştırılabilir(DLL/EXE) dosyalarını** CompatibilityAPI V2'de COAload
-(C:/CompatibilityAPI/coaload.exe) ile ayrı ayrı açıp, ayrı ayrı modlanmasını beklemeniz gerekiyor. Bunun sebebi uygulamaların içeri aktardığı DLL dosyalarının ve uygulamanın kendisinin hangi API'yi kullandığını V2'de tam olarak anlamanın mümkün olmaması. 
+(C:/CompatibilityAPI/coaload.exe) ile ayrı ayrı açıp, ayrı ayrı modlanmasını beklemeniz gerekiyor. Bunun sebebi uygulamaların içeri aktardığı DLL dosyalarının ve uygulamanın kendisinin hangi API'yi kullandığını V2'de tam olarak anlamanın mümkün olmaması. Ayrıca uygulamalarınızı daha da manuel olarak modifiye edebilirsiniz(yani coaload olmadan).
 
 _Eğer uygulamanızın çok dosyası varsa `shell:sendto` klasörüne C:/CompatibilityAPI/coaload.exe'nin kısayolunu attıktan sonra çoklu olarak dosyaları seçip `Gönder` menüsünden dosyaları toplu modifiye edebilirsiniz._
 
